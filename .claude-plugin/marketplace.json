@@ -1,0 +1,14 @@
+{
+  "name": "modernmail",
+  "owner": {
+    "name": "MODERNMAIL LIMITED",
+    "email": "info@modernmail.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "modernmail-letters",
+      "source": "./plugins/modernmail-letters",
+      "description": "Send real paper letters by Royal Mail through ModernMail: upload, check the address, quote, confirm and order."
+    }
+  ]
+}
