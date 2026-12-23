@@ -1,13 +1,21 @@
 {
   "name": "modernmail-letters",
+  "displayName": "ModernMail Letters",
   "description": "Send real paper letters by Royal Mail through ModernMail: upload, check the address, quote, confirm and order.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "MODERNMAIL LIMITED",
     "email": "info@modernmail.co.uk",
     "url": "https://modernmail.co.uk"
   },
   "homepage": "https://modernmail.co.uk/ai-agents",
+  "repository": "https://github.com/modernmailuk/skills",
   "license": "MIT",
-  "keywords": ["letter", "post", "mail", "royal mail", "print and post", "uk"]
+  "keywords": ["letter", "letters", "post", "mail", "royal mail", "print and post", "uk", "mcp", "agent skill"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://modernmail.co.uk/ai-agents",
+  "supportUrl": "https://modernmail.co.uk/contact",
+  "privacyPolicyUrl": "https://modernmail.co.uk/privacy",
+  "termsOfServiceUrl": "https://modernmail.co.uk/terms",
+  "network": { "hosts": ["modernmail.co.uk"] }
 }

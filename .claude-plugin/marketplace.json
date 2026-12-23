@@ -1,5 +1,6 @@
 {
   "name": "modernmail",
+  "description": "Skills from ModernMail, the UK print-and-post service: send real paper letters by Royal Mail from an AI agent.",
   "owner": {
     "name": "MODERNMAIL LIMITED",
     "email": "info@modernmail.co.uk"

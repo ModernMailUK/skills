@@ -1,9 +1,9 @@
 ---
 name: modernmail-letters
-description: "Send a real paper letter by post through ModernMail, a UK print-and-post service. Upload a PDF or Word document, check the address, get a quote, confirm with the user, place the order, then track or cancel it. Use when the user asks to post, mail or send a physical letter or document by Royal Mail, or asks what posting one would cost. Not for email or text messages."
+description: "Send a real paper letter by post through ModernMail, a UK print-and-post service that posts to UK and overseas addresses. Upload a PDF or Word document, check the address, get a quote, confirm with the user, place the order, then track or cancel it. Use when the user asks to post, mail or send a physical letter or document by Royal Mail (including recorded, signed-for, tracked or special delivery), or asks what posting one would cost. Not for email or text messages."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Sending letters with ModernMail
@@ -85,14 +85,14 @@ Send these headers on every call that needs a key:
 
 ```
 Authorization: Bearer $MODERNMAIL_API_KEY
-x-modernmail-client: skill/1.0.0
+x-modernmail-client: skill/1.0.1
 ```
 
 The second header only labels the order as coming from this skill. Reference the key as the environment variable inside the command; never expand it into text the user sees.
 
 ```bash
 BASE=https://modernmail.co.uk/api/v1
-AUTH=(-H "Authorization: Bearer $MODERNMAIL_API_KEY" -H "x-modernmail-client: skill/1.0.0")
+AUTH=(-H "Authorization: Bearer $MODERNMAIL_API_KEY" -H "x-modernmail-client: skill/1.0.1")
 
 # 1. Upload (or send JSON {"url": "https://..."} for a file that is already online)
 FILE=$(curl -s "${AUTH[@]}" -F file=@letter.pdf "$BASE/files" | jq -r .id)

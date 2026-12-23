@@ -6,6 +6,8 @@ Agent skills for [ModernMail](https://modernmail.co.uk), a UK service that print
 
 Teaches an AI agent to send a real paper letter: upload a PDF or Word document, check the address, get a quote, confirm with you, place the order, then track or cancel it. The agent always shows you the price and waits for your yes before it orders.
 
+In Claude Code the plugin also adds the command `/modernmail-letters:send-letter`.
+
 The skill follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` files.
 
 ### Install in Claude Code
