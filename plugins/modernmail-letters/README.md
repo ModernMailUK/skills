@@ -1,6 +1,6 @@
 # ModernMail Letters
 
-Send a real paper letter from a conversation. [ModernMail](https://modernmail.co.uk) is a UK service that prints your document, puts it in an envelope and posts it by Royal Mail. Our own team prints and posts every letter in Manchester.
+Send a real paper letter from a conversation. [ModernMail](https://modernmail.co.uk) is a UK service that prints your document, puts it in an envelope and posts it. Royal Mail delivers it. Our own team prints and posts every letter in Manchester.
 
 Ask your agent to post a PDF or Word document to a postal address. It uploads the file, checks the address, shows you the price and each recipient, and places the order only after you say yes.
 

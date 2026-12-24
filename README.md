@@ -1,6 +1,6 @@
 # ModernMail skills
 
-Agent skills for [ModernMail](https://modernmail.co.uk), a UK service that prints a document, puts it in an envelope and posts it by Royal Mail.
+Agent skills for [ModernMail](https://modernmail.co.uk), a UK service that prints a document, puts it in an envelope and posts it. Royal Mail delivers it.
 
 ## modernmail-letters
 
